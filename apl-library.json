@@ -1,0 +1,20 @@
+{
+  "name": "yousleep_common",
+  "package": "yousleep-common",
+  "version": "1.0.0",
+  "title": "مكتبة yousleep_common للغة APL",
+  "description": "مكتبة yousleep_common للغة APL. كلمات عربية للغة APL تلف حزمة yousleep_common.",
+  "entry": "yousleep_common_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yousleep-common"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yousleep_common"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yousleep_common"
+}
