@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة yousleep_common للغة APL
 
 مكتبة yousleep_common للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yousleep_common`.
